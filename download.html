@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install FolderPilot</title>
+<meta name="claude:search" content="Step-by-step install guide for the FolderPilot beta on a Mac. It lists the requirements, links to the download on GitHub, and explains how to open an app that is not signed by Apple. Indigo and white page with numbered steps a short troubleshooting section and a thank-you with a feedback button.">
+<meta name="description" content="How to download and install the FolderPilot beta on an Apple Silicon Mac, step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="Install FolderPilot">
+<meta property="og:description" content="How to download and install the FolderPilot beta on an Apple Silicon Mac, step by step.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://folderpilot.github.io/assets/social-card.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff"/><path d="M12 20a4 4 0 0 1 4-4h9l4 4h19a4 4 0 0 1 4 4v3H12z" fill="#4f46e5" fill-opacity=".55"/><path d="M9 29h46l-4 18a4 4 0 0 1-4 3H16a4 4 0 0 1-4-3z" fill="#4f46e5"/><path d="M23 38l6 6 11-11" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      FolderPilot
+    </a>
+    <a class="link" href="index.html#how">How it works</a>
+    <a class="link" href="index.html#privacy">Privacy</a>
+    <a class="link" href="index.html#beta">Beta</a>
+  </div>
+</nav>
+
+<header class="band hero short">
+  <div class="wrap">
+    <div>
+      <span class="tag">Beta 0.1.0b2 · Apple Silicon · macOS 14 or later</span>
+      <h1>Install FolderPilot</h1>
+      <p class="sub">Five steps. The download comes from FolderPilot's GitHub page, and macOS asks you to allow the app once because this beta is not signed by Apple.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band alt">
+  <div class="wrap">
+    <h2>Check your Mac first</h2>
+    <p class="lede">Open the Apple menu in the top-left corner and choose About This Mac.</p>
+    <div class="req">
+      <div class="card"><b>Chip: Apple M1 or newer</b><p>If it says Intel, this beta won't run on your Mac yet.</p></div>
+      <div class="card"><b>macOS 14 Sonoma or later</b><p>The number appears under the macOS name, for example macOS 15.</p></div>
+    </div>
+
+    <ol class="install">
+      <li>
+        <div>
+          <h3>Download the disk image</h3>
+          <p>On the Releases page, find FolderPilot 0.1.0b2 and click the file ending in .dmg under Assets. It goes to your Downloads folder.</p>
+          <a class="btn primary" href="https://github.com/folderpilot/FolderPilot/releases">Go to the download on GitHub</a>
+          <p class="warn">Only download FolderPilot from this page. Copies from other sites may not be the real app.</p>
+          <p>FolderPilot is free under the MIT License. The app also includes Qt and other open-source components under their own licenses, listed in the <a href="https://github.com/folderpilot/FolderPilot/blob/main/THIRD_PARTY_NOTICES.md">third-party notices</a>.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Open the disk image</h3>
+          <p>In Finder, open Downloads and double-click the .dmg file. A window opens with FolderPilot and a link to Applications.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Move it to Applications</h3>
+          <p>Drag FolderPilot onto the Applications link in that window. Then eject the disk image, open your Applications folder and double-click FolderPilot.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>macOS blocks it the first time</h3>
+          <p>You'll see a message that Apple could not verify FolderPilot. This is expected for an app that isn't signed by Apple yet.</p>
+          <p class="warn">Click <kbd>Done</kbd>. Don't choose Move to Trash.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Allow it in System Settings</h3>
+          <p>Open System Settings, go to <kbd>Privacy &amp; Security</kbd> and scroll down to the Security section. Next to the FolderPilot message, click <kbd>Open Anyway</kbd>, then confirm with your password or Touch ID.</p>
+          <p>FolderPilot opens. You only do this once per version.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Your first run</h2>
+    <p class="lede">Start with copies or sample files, not your only copy of something important. Choose a folder, click Organize my files, read the plan, and only then click Apply changes. History / Undo puts moved files back.</p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>If something goes wrong</h2>
+    <div style="margin-top:20px">
+      <details>
+        <summary>I don't see Open Anyway in Privacy &amp; Security</summary>
+        <p>The button appears for about an hour after you try to open the app. Open FolderPilot again from Applications, click Done, then go back to Privacy &amp; Security.</p>
+      </details>
+      <details>
+        <summary>I want to confirm the file is the real one</summary>
+        <p>If the release includes a .dmg.sha256 file, open it to see the checksum. Then open Terminal, run the line below, and check that both match.</p>
+        <pre><code>shasum -a 256 ~/Downloads/FolderPilot*.dmg</code></pre>
+      </details>
+      <details>
+        <summary>It still won't open</summary>
+        <p>Open an issue on GitHub with your Mac model, your macOS version and what you saw. Report security or data-safety problems privately from the repository's Security tab.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="band hero short">
+  <div class="wrap">
+    <div>
+      <h2>Thanks for trying the FolderPilot beta</h2>
+      <p class="sub">Tell us what worked and what didn't. Every report helps shape the next version.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/folderpilot/FolderPilot/issues">Share feedback</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>FolderPilot · open source under the MIT License</span>
+    <span><a href="https://github.com/folderpilot/FolderPilot">GitHub</a> · <a href="https://github.com/folderpilot/FolderPilot/blob/main/PRIVACY.md">Privacy</a> · <a href="https://github.com/folderpilot/FolderPilot/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/folderpilot/FolderPilot/blob/main/THIRD_PARTY_NOTICES.md">Licenses</a></span>
+  </div>
+</footer>
+</body>
+</html>
