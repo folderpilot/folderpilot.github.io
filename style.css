@@ -6,6 +6,7 @@
   --muted:light-dark(#6e6e73,#9a9aa2);
   --line:light-dark(#e3e3e8,#34343a);
   --accent:light-dark(#4f46e5,#7c78f0);
+  --primary:#4f46e5; /* white text goes on this, not on accent */
   --hero:light-dark(#4f46e5,#24216b);
   --hero-ink:#ffffff;
   --soft:light-dark(#eef0ff,#26254a);
@@ -118,11 +119,11 @@ footer a{color:inherit}
 .req .card b{display:block;font-size:17px;margin-bottom:4px}
 ol.install{list-style:none;counter-reset:s;padding:0;margin:32px 0 0;display:grid;gap:18px}
 ol.install>li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
-ol.install>li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center;font-size:18px}
+ol.install>li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--primary);color:#fff;font-weight:700;display:grid;place-items:center;font-size:18px}
 ol.install h3{margin:8px 0 6px}
 ol.install p{color:var(--muted)}
 ol.install p+p{margin-top:8px}
-ol.install .btn.primary{background:var(--accent);color:#fff;margin-top:14px}
+ol.install .btn.primary{background:var(--primary);color:#fff;margin-top:14px}
 .warn{margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--soft);color:var(--ink)!important;font-size:15px}
 kbd{font:inherit;font-weight:600;color:var(--ink)}
 pre{background:var(--alt);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0 0;font-size:14px}
@@ -131,3 +132,4 @@ details:last-child{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;font-weight:600;min-height:28px}
 details p{color:var(--muted);margin-top:10px}
 @media(max-width:600px){ol.install>li{grid-template-columns:1fr;gap:10px;padding:18px}ol.install>li::before{width:36px;height:36px;font-size:16px}ol.install .btn.primary{width:100%;justify-content:center}}
+ol.install .btn+p{margin-top:12px}

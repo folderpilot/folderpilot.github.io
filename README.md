@@ -14,7 +14,7 @@ Then open http://localhost:8000.
 
 GitHub Pages publishes the `main` branch of this repository at https://folderpilot.github.io/ after every push. The app lives in [folderpilot/FolderPilot](https://github.com/folderpilot/FolderPilot).
 
-- The download link needs a published `0.1.0b2` release.
+- For each new release, update the version, the file size and the direct `.dmg` link in `download.html`, and the version in `index.html`. Check that the link downloads the file.
 - `assets/preview.png` is a resized copy of `docs/organization-preview.png` in the app repository. Update both together if the main window changes.
 
 ## Logo files
